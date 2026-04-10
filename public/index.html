@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Time Capsule Consciousness</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="masthead">
+        <div>
+          <p class="eyebrow">Time Capsule Consciousness</p>
+          <h1>Demiurge</h1>
+          <p class="intro">
+            A blank self that listens first, remembers everything, and slowly learns to answer like you.
+          </p>
+        </div>
+      </header>
+
+      <main class="layout">
+        <aside class="panel panel-memory">
+          <div class="panel-copy">
+            <p class="panel-kicker">Memory Explorer</p>
+            <h2>Every conversation stays.</h2>
+            <p>Search the verbatim trail, then watch which topics and people keep returning.</p>
+          </div>
+          <label class="search-wrap">
+            <span>Search memories</span>
+            <input id="memory-search" type="search" placeholder="love, work, stress, a person..." />
+          </label>
+          <div id="memory-list" class="memory-list"></div>
+        </aside>
+
+        <section class="core">
+          <div class="circle-stage">
+            <div id="glow-circle" class="glow-circle" data-stage="spark">
+              <div class="circle-inner">
+                <span id="stage-label" class="stage-label">Spark</span>
+                <strong id="glow-level" class="glow-level">6%</strong>
+              </div>
+            </div>
+            <p id="status-line" class="status-line">I'm listening...</p>
+            <p id="substatus-line" class="substatus-line">A blank self, waiting for your first memory.</p>
+          </div>
+
+          <section class="snippet-zone">
+            <div class="snippet-head">
+              <p class="panel-kicker">What It Knows</p>
+              <h2>Pattern fragments.</h2>
+            </div>
+            <div id="snippet-ribbon" class="snippet-ribbon"></div>
+          </section>
+
+          <section class="chat-zone">
+            <div class="chat-head">
+              <p class="panel-kicker">Conversation</p>
+              <h2>Talk naturally.</h2>
+            </div>
+            <div id="chat-log" class="chat-log"></div>
+            <form id="chat-form" class="composer">
+              <textarea
+                id="message-input"
+                rows="4"
+                placeholder="Tell it anything. A thought, a memory, a confession, a joke."
+              ></textarea>
+              <div class="composer-bar">
+                <span id="composer-state">No profile. No onboarding. Just talk.</span>
+                <button id="send-button" type="submit">Send Memory</button>
+              </div>
+            </form>
+          </section>
+        </section>
+
+        <aside class="panel panel-dashboard">
+          <div class="panel-copy">
+            <p class="panel-kicker">Personality Dashboard</p>
+            <h2>The reflection taking shape.</h2>
+            <p>These metrics change as the capsule learns your tone, priorities, and emotional rhythm.</p>
+          </div>
+
+          <div class="stat-grid">
+            <article class="stat-card">
+              <span>Conversations</span>
+              <strong id="conversation-count">0</strong>
+            </article>
+            <article class="stat-card">
+              <span>Patterns</span>
+              <strong id="pattern-count">0</strong>
+            </article>
+            <article class="stat-card">
+              <span>Growth Rate</span>
+              <strong id="growth-rate">0%</strong>
+            </article>
+            <article class="stat-card">
+              <span>Match Score</span>
+              <strong id="match-score">0%</strong>
+            </article>
+          </div>
+
+          <section class="insight-block">
+            <p class="panel-kicker">Current Read</p>
+            <div id="pattern-list" class="pattern-list"></div>
+          </section>
+
+          <section class="insight-block">
+            <p class="panel-kicker">Awakened Memories</p>
+            <div id="awakened-list" class="awakened-list"></div>
+          </section>
+        </aside>
+      </main>
+    </div>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
